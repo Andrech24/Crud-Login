@@ -1,0 +1,15 @@
+<div class="login-container">
+  <div class="card">
+    <h1>GYM STORE</h1>
+    <p>Iniciar Sesión</p>
+
+    <input type="email" placeholder="Correo electrónico" [(ngModel)]="correo">
+    <input type="password" placeholder="Contraseña" [(ngModel)]="password">
+
+    <button (click)="login()">Ingresar</button>
+
+    <div class="extra-links">
+      <a routerLink="/registro">¿No tienes cuenta? Regístrate</a>
+    </div>
+  </div>
+</div>

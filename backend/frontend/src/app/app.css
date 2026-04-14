@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #111, #000, #1e1e1e);
+}
+
+/* CONTENEDOR LOGIN */
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* TARJETA */
+.card {
+  background: white;
+  padding: 40px;
+  width: 350px;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.4);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* TITULO */
+h1 {
+  margin: 0;
+  color: #111;
+  font-size: 38px;
+}
+
+p {
+  color: gray;
+  margin-bottom: 25px;
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 15px;
+}
+
+/* BOTON */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #111;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff6b2b;
+}
+
+/* LINKS */
+.extra-links {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.extra-links a {
+  color: #111;
+  text-decoration: none;
+}
+
+.extra-links a:hover {
+  color: #ff6b2b;
+}
+
+/* RESPONSIVE */
+@media (max-width: 500px) {
+  .card {
+    width: 90%;
+    padding: 25px;
+  }
+}

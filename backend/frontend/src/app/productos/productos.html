@@ -1,0 +1,54 @@
+<div class="panel">
+  <div class="top-bar">
+    <div>
+      <h1>Productos de Gym Store</h1>
+      <p>CRUD de productos protegido con login.</p>
+    </div>
+
+    <div>
+      <button (click)="cerrarSesion()">Cerrar sesión</button>
+    </div>
+  </div>
+
+  <div class="formulario-producto">
+    <input type="text" placeholder="Nombre" [(ngModel)]="producto.nombre">
+    <input type="text" placeholder="Descripción" [(ngModel)]="producto.descripcion">
+    <input type="number" placeholder="Precio" [(ngModel)]="producto.precio">
+    <input type="number" placeholder="Stock" [(ngModel)]="producto.stock">
+
+    <button (click)="guardarProducto()">
+      {{ editando ? 'Actualizar producto' : 'Crear producto' }}
+    </button>
+
+    <button *ngIf="editando" (click)="cancelarEdicion()">
+      Cancelar
+    </button>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Descripción</th>
+        <th>Precio</th>
+        <th>Stock</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let p of productos">
+        <td>{{ p.id }}</td>
+        <td>{{ p.nombre }}</td>
+        <td>{{ p.descripcion }}</td>
+        <td>{{ p.precio }}</td>
+        <td>{{ p.stock }}</td>
+        <td>
+          <button (click)="editarProducto(p)">Editar</button>
+          <button (click)="eliminarProducto(p.id)">Eliminar</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

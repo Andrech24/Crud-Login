@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.panel {
+  padding: 40px;
+  background: linear-gradient(135deg,#111,#000);
+  min-height: 100vh;
+  color: white;
+}
+
+h1 {
+  margin-bottom: 10px;
+  font-size: 35px;
+}
+
+p {
+  color: #aaa;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 12px 20px;
+  background: #ff6b2b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 20px 0;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff5722;
+  transform: scale(0.97);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #1a1a1a;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0,0,0,.3);
+}
+
+th, td {
+  padding: 15px;
+  border-bottom: 1px solid #333;
+  text-align: left;
+}
+
+th {
+  background: #222;
+  color: #ff6b2b;
+}
+
+tr:hover {
+  background: #2a2a2a;
+}
+
+.formulario-producto{display:grid;grid-template-columns:repeat(2,minmax(180px,1fr));gap:10px;margin:20px 0;}
+.formulario-producto button{width:100%;}
